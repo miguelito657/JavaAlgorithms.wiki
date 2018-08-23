@@ -2,7 +2,7 @@
 <head>
 </head>
 <body>
- <h1> Home </h1>
+ <a href="https://github.com/miguelito657/JavaAlgorithms/wiki"><h1> Home </h1></a>
  <h2> Cliente-Servidor </h2>
  <p>Es el esquema o arquitectura <b>(no producto)</b> más utilizado actualmente para el itnercambio de datos en una red, donde:</p>
  <ul>
