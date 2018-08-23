@@ -11,7 +11,7 @@
    <li><h2><a href="https://github.com/miguelito657/JavaAlgorithms/wiki/Direccionamiento-en-Internet"> Unidades 
    Metricas</a> 
    </h2></li> 
-   <li><h2><a href="https://github.com/miguelito657/JavaAlgorithms/wiki/Direccionamiento-en-Internet"> Arquitectura cliente 
+   <li><h2><a href="https://github.com/miguelito657/JavaAlgorithms/wiki/Arquitectura-cliente-servidor"> Arquitectura cliente 
    servidor </a></h2></li> 
   </ol>
    
