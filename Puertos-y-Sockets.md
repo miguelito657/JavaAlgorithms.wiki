@@ -11,7 +11,7 @@
   <ul>
    <li>Asignación universal
     <p>
-    Donde se maneja un rango de números fijos asociados a los procesos más utilizados y se recomiendo no utilizarlos para ejecución de aplicaciones o procesos diferentes alas que tiene asignados
+    Donde se maneja un rango de números fijos asociados a los procesos más utilizados y se recomiendo no utilizarlos para ejecución de aplicaciones o procesos diferentes a las que tiene asignados
     <sub>Por ejemplo: TCP/IP reserva los primeros 1024 puertos para sus protocolos especificos.</sub>
     </p>
    </li>
