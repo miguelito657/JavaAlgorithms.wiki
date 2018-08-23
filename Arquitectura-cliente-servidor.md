@@ -4,7 +4,7 @@
 <body>
  <h1> <a href="https://github.com/miguelito657/JavaAlgorithms/wiki"> Home </a> </h1>
  <h2> Cliente-Servidor </h2>
- <p>Es el esquema o arquitectura <b>(no producto)</b> más utilizado actualmente para el itnercambio de datos en una red, donde:</p>
+ <p>Es el esquema o arquitectura <b>(no producto)</b> más utilizado actualmente para el intercambio de datos en una red, donde:</p>
  <ul>
   <li>Uno de los equipos es el <strong>cliente</strong> <p>Generalmente un pc con GUI, que se encarga de solicitar un 
   <i>servicio</i>.</p> 
